@@ -73,6 +73,7 @@ A focused selection of credentials most relevant to my work across AI, data plat
 
 - **DevOps Professional Certificate by PagerDuty and LinkedIn** · PagerDuty · Nov 2026
 - **IBM DevOps and Software Engineering Professional Certificate** · Cognitive Class (IBM) · Oct 2026
+- **Docker Foundations Professional Certificate** · Docker, Inc · Nov 2026
 
 **Languages:** English — **C1 Advanced**, EF SET English Certificate (61/100) · Nov 2026.
 
