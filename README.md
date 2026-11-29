@@ -14,11 +14,25 @@ I'm a **Software & Product Engineer** and founder at **KAISEI**. I build end-to-
 
 Rather than treating cloud, data and AI as separate disciplines, I work across the architecture that connects them — from backend systems and pipelines to intelligent, human-centered experiences.
 
+## Engineering identity
+
+<p align="center">
+  <a href="https://armandobeta.pages.dev"><img src="./assets/engineering-collector.svg" alt="Engineering with purpose — Armando Betancourt collector card. Three engineering domains, nine core technologies, first place at the Accessible App &amp; Tech Showcase and over ten interactive learning modalities." width="100%" /></a>
+</p>
+
 ## Three connected focus areas
 
 <p align="center">
   <img src="./assets/engineering-stack.svg" alt="Three connected focus areas: Cloud Architecture and DevOps forms the foundation, supporting Data Engineering, which powers AI Product Engineering." width="100%" />
 </p>
+
+## The city I am building
+
+<p align="center">
+  <img src="./assets/project-atlas.svg" alt="Isometric project atlas: AeroOps, AUGUST, Evermore, TRACE, PIXEL GO, ETERNAL, Changemaker and Thinki. Building heights are illustrative, not contribution or performance metrics." width="100%" />
+</p>
+
+<sub>Eight selected projects across cloud, data, AI and human-centered product engineering. The skyline is a conceptual map of the portfolio, not a quantitative ranking.</sub>
 
 ## Selected engineering work
 
