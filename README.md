@@ -89,25 +89,25 @@ A focused selection of credentials most relevant to my work across AI, data plat
 
 ### AI Engineering & Advanced Analytics
 
-- **AI Engineer for Developers Associate** · DataCamp · Nov 2026–Nov 2028 · Credential ID: `AIEDA0014190285394`
-- **Google Advanced Data Analytics Professional Certificate** · Google · Nov 2026
-- **Advanced Machine Learning Operations** · Databricks · Oct 2026
+- **AI Engineer for Developers Associate** · DataCamp · Credential ID: `AIEDA0014190285394`
+- **Google Advanced Data Analytics Professional Certificate** · Google
+- **Advanced Machine Learning Operations** · Databricks
 - **Microsoft Certified: Azure AI Fundamentals** · Microsoft · Dec 2024
 
 ### Data Engineering & Cloud Architecture
 
-- **Data Engineer** · DataCamp · Oct 2026–Oct 2028 · Credential ID: `DE0019283646760`
-- **[AWS Databricks Platform Architect](https://credentials.databricks.com/78da2310-47e9-41ee-a661-51929aac0fb3)** · Databricks · Oct 2026
-- **GCP Databricks Platform Architect** · Databricks · Oct 2026
-- **[Advanced Techniques with Apache Spark Declarative Pipelines](https://credentials.databricks.com/f4874414-bff2-41bf-8cc9-a3058d9c85a4)** · Databricks · Oct 2026
+- **Data Engineer** · DataCamp · Credential ID: `DE0019283646760`
+- **[AWS Databricks Platform Architect](https://credentials.databricks.com/78da2310-47e9-41ee-a661-51929aac0fb3)** · Databricks
+- **GCP Databricks Platform Architect** · Databricks
+- **[Advanced Techniques with Apache Spark Declarative Pipelines](https://credentials.databricks.com/f4874414-bff2-41bf-8cc9-a3058d9c85a4)** · Databricks
 
 ### DevOps & Platform Engineering
 
-- **DevOps Professional Certificate by PagerDuty and LinkedIn** · PagerDuty · Nov 2026
-- **IBM DevOps and Software Engineering Professional Certificate** · Cognitive Class (IBM) · Oct 2026
-- **Docker Foundations Professional Certificate** · Docker, Inc · Nov 2026
+- **DevOps Professional Certificate by PagerDuty and LinkedIn** · PagerDuty
+- **IBM DevOps and Software Engineering Professional Certificate** · Cognitive Class (IBM)
+- **Docker Foundations Professional Certificate** · Docker, Inc
 
-**Languages:** English — **C1 Advanced**, EF SET English Certificate (61/100) · Nov 2026.
+**Languages:** English — **C1 Advanced**, EF SET English Certificate (61/100).
 
 ---
 
