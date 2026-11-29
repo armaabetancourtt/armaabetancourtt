@@ -3,30 +3,32 @@
 </p>
 
 <p align="center">
-  <a href="https://armandobeta.pages.dev"><img src="https://img.shields.io/badge/PORTFOLIO-Explore_my_work-121A36?style=for-the-badge&labelColor=0A1025&color=346DC1" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/armaabetancourt/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-121A36?style=for-the-badge&labelColor=0A1025&color=6261C9&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://kaisei.com.mx"><img src="https://img.shields.io/badge/KAISEI-Venture_Studio-121A36?style=for-the-badge&labelColor=0A1025&color=A35FD4" alt="KAISEI"/></a>
+  <a href="https://armandobeta.pages.dev"><img src="https://img.shields.io/badge/PORTFOLIO-Explore_my_work-121A36?style=for-the-badge&labelColor=071B4B&color=1257FF" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/armaabetancourt/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-121A36?style=for-the-badge&labelColor=071B4B&color=1257FF&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://kaisei.com.mx"><img src="https://img.shields.io/badge/KAISEI-Venture_Studio-121A36?style=for-the-badge&labelColor=071B4B&color=1257FF" alt="KAISEI"/></a>
 </p>
 
 ### Engineering the systems behind intelligent products.
+
+<sub>ARMANDO BETA / THE ENGINEER / MONTERREY, MX</sub>
 
 I'm a **Software & Product Engineer** and founder at **KAISEI**. I build end-to-end technology products where **cloud infrastructure, reliable data systems and applied AI** meet thoughtful product design.
 
 Rather than treating cloud, data and AI as separate disciplines, I work across the architecture that connects them — from backend systems and pipelines to intelligent, human-centered experiences.
 
-## Engineering identity
+## 01 / Engineering identity
 
 <p align="center">
   <a href="https://armandobeta.pages.dev"><img src="./assets/engineering-collector.svg" alt="Engineering with purpose — Armando Betancourt collector card. Three engineering domains, nine core technologies, first place at the Accessible App &amp; Tech Showcase and over ten interactive learning modalities." width="100%" /></a>
 </p>
 
-## Three connected focus areas
+## 02 / Three connected focus areas
 
 <p align="center">
   <img src="./assets/engineering-stack.svg" alt="Three connected focus areas: Cloud Architecture and DevOps forms the foundation, supporting Data Engineering, which powers AI Product Engineering." width="100%" />
 </p>
 
-## The city I am building
+## 03 / The city I am building
 
 <p align="center">
   <img src="./assets/project-atlas.svg" alt="Isometric project atlas: AeroOps, AUGUST, Evermore, TRACE, PIXEL GO, ETERNAL, Changemaker and Thinki. Building heights are illustrative, not contribution or performance metrics." width="100%" />
@@ -34,7 +36,11 @@ Rather than treating cloud, data and AI as separate disciplines, I work across t
 
 <sub>Eight selected projects across cloud, data, AI and human-centered product engineering. The skyline is a conceptual map of the portfolio, not a quantitative ranking.</sub>
 
-## Selected engineering work
+## 04 / Selected engineering work
+
+<p align="center">
+  <img src="./assets/editorial-work.svg" alt="The work — evidence, not promises. Conceptual artwork for AUGUST, TRACE and AeroOps." width="100%" />
+</p>
 
 Four projects with documented implementations, reproducible tests or explicit evaluation contracts. The links below point to **versioned technical evidence**, not just product descriptions.
 
@@ -47,13 +53,21 @@ Four projects with documented implementations, reproducible tests or explicit ev
 
 <sub>Engineering note: projects may include research-stage functionality, simulated data or opt-in evaluations. Linked documentation describes what is implemented, how to reproduce it and what remains unverified; no production-scale or real-user performance is implied.</sub>
 
-## Products with a human purpose
+## 05 / Products with a human purpose
 
-- **[ETERNAL](https://github.com/zeusacad/Eternal-K)** — a digital ecosystem designed to support neurodivergent users through accessibility, personalization and human-centered interactions.
-- **[Changemaker](https://github.com/zeusacad/changemakerweb)** — a platform connecting young people, innovation initiatives and universities.
+<p align="center">
+  <img src="./assets/editorial-purpose.svg" alt="Technology for people — ETERNAL, Changemaker and Thinki." width="100%" />
+</p>
+
+- **ETERNAL** — a digital ecosystem designed to support neurodivergent users through accessibility, personalization and human-centered interactions.
+- **Changemaker** — a platform connecting young people, innovation initiatives and universities.
 - **Thinki** — a native Swift/iOS EdTech app for children with ADHD. I led technical development and designed **iPart**, a participation metric intended to reduce bias; the project placed **first among ten teams** at the Accessible App & Tech Showcase.
 
-## Engineering toolkit
+## 06 / Engineering toolkit
+
+<p align="center">
+  <img src="./assets/editorial-toolkit.svg" alt="Nine core technologies: AWS, Azure, Python, MySQL, Docker, MongoDB, Vue, Swift and Databricks." width="100%" />
+</p>
 
 | Layer | Technologies & practices |
 | :--- | :--- |
@@ -62,7 +76,11 @@ Four projects with documented implementations, reproducible tests or explicit ev
 | **Data & intelligence** | Databricks · Apache Spark · Pandas · NumPy · scikit-learn · TensorFlow · data modeling · ETL/ELT |
 | **Product & systems** | Native mobile · realtime systems · API design · system architecture · UI/UX · human-centered design |
 
-## Education & selected credentials
+## 07 / Education & selected credentials
+
+<p align="center">
+  <img src="./assets/editorial-credentials.svg" alt="Evidence of what I do — software engineering education and professional credentials." width="100%" />
+</p>
 
 **Software Development Engineering** · Universidad Tecmilenio  
 **Specialized focus track:** DevOps Methodologies *(part of the engineering degree, not a separate postgraduate qualification).*
@@ -92,6 +110,10 @@ A focused selection of credentials most relevant to my work across AI, data plat
 **Languages:** English — **C1 Advanced**, EF SET English Certificate (61/100) · Nov 2026.
 
 ---
+
+<p align="center">
+  <a href="https://armandobeta.pages.dev"><img src="./assets/editorial-close.svg" alt="Build what comes next — explore the Armando Beta portfolio." width="100%" /></a>
+</p>
 
 <p align="center">
   <strong>I build products like systems, design them like stories, and ship them like they matter.</strong><br/>
