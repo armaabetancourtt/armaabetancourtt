@@ -10,7 +10,7 @@
 
 ### Engineering the systems behind intelligent products.
 
-<sub>ARMANDO BETA / THE ENGINEER / MONTERREY, MX</sub>
+<sub>ARMANDO BETANCOURT / THE ENGINEER / MONTERREY, MX</sub>
 
 I'm a **Software & Product Engineer** and founder at **KAISEI**. I build end-to-end technology products where **cloud infrastructure, reliable data systems and applied AI** meet thoughtful product design.
 
@@ -112,7 +112,7 @@ A focused selection of credentials most relevant to my work across AI, data plat
 ---
 
 <p align="center">
-  <a href="https://armandobeta.pages.dev"><img src="./assets/editorial-close.svg" alt="Build what comes next — explore the Armando Beta portfolio." width="100%" /></a>
+  <a href="https://armandobeta.pages.dev"><img src="./assets/editorial-close.svg" alt="Build what comes next — explore the Armando Betancourt portfolio." width="100%" /></a>
 </p>
 
 <p align="center">
