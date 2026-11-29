@@ -31,10 +31,10 @@ Rather than treating cloud, data and AI as separate disciplines, I work across t
 ## 03 / The city I am building
 
 <p align="center">
-  <img src="./assets/project-atlas.svg" alt="Isometric project atlas: AeroOps, AUGUST, Evermore, TRACE, PIXEL GO, ETERNAL, Changemaker and Thinki. Building heights are illustrative, not contribution or performance metrics." width="100%" />
+  <img src="./assets/project-atlas.svg" alt="Isometric project atlas: AeroOps, AUGUST, Evermore, TRACE, PIXEL GO, ETERNAL, Changemaker, Thinki, NEXO and NEURAL. Building heights are illustrative, not contribution or performance metrics." width="100%" />
 </p>
 
-<sub>Eight selected projects across cloud, data, AI and human-centered product engineering. The skyline is a conceptual map of the portfolio, not a quantitative ranking.</sub>
+<sub>Ten selected projects across cloud, data, AI and human-centered product engineering. The skyline is a conceptual map of the portfolio, not a quantitative ranking.</sub>
 
 ## 04 / Selected engineering work
 
@@ -42,7 +42,7 @@ Rather than treating cloud, data and AI as separate disciplines, I work across t
   <img src="./assets/editorial-work.svg" alt="The work — evidence, not promises. Conceptual artwork for AUGUST, TRACE and AeroOps." width="100%" />
 </p>
 
-Four projects with documented implementations, reproducible tests or explicit evaluation contracts. The links below point to **versioned technical evidence**, not just product descriptions.
+Six projects with documented implementations, reproducible tests or explicit evaluation contracts. Public links point to **versioned technical evidence**, not just product descriptions; research and local engineering laboratories are described by their current scope.
 
 | Project | Engineering focus | Evidence |
 | :--- | :--- | :--- |
@@ -50,6 +50,8 @@ Four projects with documented implementations, reproducible tests or explicit ev
 | **[Evermore](https://github.com/armaabetancourtt/evermore)** · AI-native language and runtime | Typed agent workflows, tool authorization, evaluation and deterministic testing. | [AI evaluation methodology](https://github.com/armaabetancourtt/evermore/blob/70b36ff466343912cdbfe4c608ed387261f41ebf/docs/LIVE_AI_EVALUATION.md) |
 | **[PIXEL GO](https://github.com/armaabetancourtt/pixelgo)** · Cross-platform file sharing | Native iOS/Android, Go backend, realtime transport and operational testing. | [Operations evidence](https://github.com/armaabetancourtt/pixelgo/blob/6b4bcdaa34e2c72aeb43eb66d7b9c6551809db6f/docs/OPERATIONS_EVIDENCE.md) |
 | **[TRACE](https://github.com/armaabetancourtt/trace)** · Geospatial mobile platform | Offline-first mobile architecture, privacy-aware data contracts and ML baselines. | [ML benchmark & data contract](https://github.com/armaabetancourtt/trace/blob/cd0024b14f226a603a43c265cb86efeacd18bc02/ml/README.md) |
+| **NEXO** · Commerce, Finance & Intelligence | End-to-end data pipelines, financial reconciliation, forecasting and explainable risk signals. | Local engineering laboratory using reproducible synthetic data; automated validation and accounting controls. |
+| **NEURAL** · Human-Centered AI & Quantum Research | Personalized phrase classification, speech ML, uncertainty-aware inference and exploratory quantum-kernel research. | Early-stage research prototype; held-out keyword evaluation and reproducible protocols, with human benefit and quantum advantage unproven. |
 
 <sub>Engineering note: projects may include research-stage functionality, simulated data or opt-in evaluations. Linked documentation describes what is implemented, how to reproduce it and what remains unverified; no production-scale or real-user performance is implied.</sub>
 
