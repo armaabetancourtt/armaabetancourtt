@@ -90,10 +90,18 @@ Six projects with documented implementations, reproducible tests or explicit eva
 A focused selection of credentials most relevant to my work across AI, data platforms and reliable product delivery.
 
 <p align="center">
-  <img src="./assets/credential-trophy-gallery.svg" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, and Thinki first place. DP-900 is in preparation, planned for December 2026; not yet earned." width="100%" />
+  <img src="./assets/credential-trophy-gallery.svg" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, Thinki first place, and DP-900 in the same collection. DP-900 is in preparation, planned for December 2026; not yet earned." width="100%" />
 </p>
 
-<sub>Custom collector medallions use issuer marks; they are not official certification badge artwork. Credential types and the project award are labeled separately.</sub>
+<sub>Custom collector medallions use issuer marks. Credential types, the project award and the in-preparation DP-900 exam are labeled separately.</sub>
+
+<p align="center"><strong>ORIGINAL BADGE ARTWORK</strong></p>
+<p align="center">
+  <a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-ai-fundamentals"><img src="https://images.credly.com/images/4136ced8-75d5-4afb-8677-40b6236e2672/twitter_thumb_201604_azure-ai-fundamentals-600x600.png" width="112" alt="Microsoft Certified: Azure AI Fundamentals — original badge artwork" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/9267a387-1a51-4ebe-8c05-976a5ec4c3d0/image.png" width="112" alt="Google Advanced Data Analytics — original badge artwork" /></a>
+</p>
+<p align="center"><sub>Issuer badge artwork for recognition; links lead to the credential descriptions, not individual verification records.</sub></p>
 
 ### AI Engineering & Advanced Analytics
 
