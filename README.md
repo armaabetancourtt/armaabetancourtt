@@ -105,12 +105,12 @@ A focused selection of credentials most relevant to my work across AI, data plat
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://www.datacamp.com/certification/ai-engineer-for-developers-associate"><img src="./assets/badges/datacamp-ai-engineer.svg" height="112" alt="DataCamp AI Engineer for Developers" /></a><br/><strong>AI Engineer</strong><br/><sub>Associate certification</sub></td>
-<td align="center" width="33%"><a href="https://www.credly.com/org/cisco/badge/cisco-certified-support-technician-cybersecurity-cc.3"><img src="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" height="112" alt="Cisco CCST Cybersecurity" /></a><br/><strong>CCST</strong><br/><sub>Cybersecurity</sub></td>
+<td align="center" width="33%"><a href="https://www.credly.com/org/cisco/badge/cisco-certified-support-technician-cybersecurity-cc.3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/ccst-cybersecurity-white.svg" /><source media="(prefers-color-scheme: light)" srcset="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" /><img src="./assets/badges/ccst-cybersecurity-white.svg" height="112" alt="Cisco CCST Cybersecurity" /></picture></a><br/><strong>CCST</strong><br/><sub>Cybersecurity</sub></td>
 <td align="center" width="33%"><a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob" height="112" alt="Google Advanced Data Analytics" /></a><br/><strong>Advanced Data Analytics</strong><br/><sub>Professional certificate</sub></td>
 </tr>
 </table>
 
-<p align="center"><sub>Issuer artwork is displayed for recognition. DP-900 is a planned exam, not an earned credential. Links point to credential descriptions rather than individual verification records.</sub></p>
+<p align="center"><sub>Issuer artwork is displayed for recognition; CCST includes a monochrome dark-theme display adaptation. DP-900 is a planned exam, not an earned credential. Links point to credential descriptions rather than individual verification records.</sub></p>
 
 ### AI Engineering & Advanced Analytics
 
