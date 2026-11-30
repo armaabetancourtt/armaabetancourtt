@@ -89,6 +89,12 @@ Six projects with documented implementations, reproducible tests or explicit eva
 
 A focused selection of credentials most relevant to my work across AI, data platforms and reliable product delivery.
 
+<p align="center">
+  <img src="./assets/credential-trophy-gallery.svg" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, and Thinki first place. DP-900 is in preparation, planned for December 2026; not yet earned." width="100%" />
+</p>
+
+<sub>Custom collector medallions use issuer marks; they are not official certification badge artwork. Credential types and the project award are labeled separately.</sub>
+
 ### AI Engineering & Advanced Analytics
 
 - **AI Engineer for Developers Associate** · DataCamp · Credential ID: `AIEDA0014190285394`
@@ -108,6 +114,14 @@ A focused selection of credentials most relevant to my work across AI, data plat
 - **DevOps Professional Certificate by PagerDuty and LinkedIn** · PagerDuty
 - **IBM DevOps and Software Engineering Professional Certificate** · Cognitive Class (IBM)
 - **Docker Foundations Professional Certificate** · Docker, Inc
+
+### Cybersecurity
+
+- **Cisco Certified Support Technician (CCST) Cybersecurity** · Cisco
+
+### Next certification milestone
+
+- **[Exam DP-900: Microsoft Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)** · Microsoft · **In preparation** · Planned exam: December 2026 (not yet earned).
 
 **Languages:** English — **C1 Advanced**, EF SET English Certificate (61/100).
 
