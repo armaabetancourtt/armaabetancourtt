@@ -96,12 +96,21 @@ A focused selection of credentials most relevant to my work across AI, data plat
 <sub>Custom collector medallions use issuer marks. Credential types, the project award and the in-preparation DP-900 exam are labeled separately.</sub>
 
 <p align="center"><strong>ORIGINAL BADGE ARTWORK</strong></p>
-<p align="center">
-  <a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-ai-fundamentals"><img src="https://images.credly.com/images/4136ced8-75d5-4afb-8677-40b6236e2672/twitter_thumb_201604_azure-ai-fundamentals-600x600.png" width="112" alt="Microsoft Certified: Azure AI Fundamentals — original badge artwork" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/9267a387-1a51-4ebe-8c05-976a5ec4c3d0/image.png" width="112" alt="Google Advanced Data Analytics — original badge artwork" /></a>
-</p>
-<p align="center"><sub>Issuer badge artwork for recognition; links lead to the credential descriptions, not individual verification records.</sub></p>
+
+<table align="center">
+<tr>
+<td align="center" width="33%"><a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-ai-fundamentals.1"><img src="https://images.credly.com/images/72a8b54d-0d27-4719-854d-5f870949ad00/blob" height="112" alt="Microsoft AI-900" /></a><br/><strong>AI-900</strong><br/><sub>Certification</sub></td>
+<td align="center" width="33%"><a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/"><img src="https://dev-to-uploads.s3.amazonaws.com/uploads/articles/xxjxdjk3gjquokl8euzu.png" height="112" alt="Azure Data Fundamentals — in preparation" /></a><br/><strong>DP-900</strong><br/><sub>In preparation · Dec 2026</sub></td>
+<td align="center" width="33%"><a href="https://www.datacamp.com/certification/data-engineer"><img src="./assets/badges/datacamp-data-engineer.svg" height="112" alt="DataCamp Certified Data Engineer" /></a><br/><strong>Data Engineer</strong><br/><sub>Certification</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://www.datacamp.com/certification/ai-engineer-for-developers-associate"><img src="./assets/badges/datacamp-ai-engineer.svg" height="112" alt="DataCamp AI Engineer for Developers" /></a><br/><strong>AI Engineer</strong><br/><sub>Associate certification</sub></td>
+<td align="center" width="33%"><a href="https://www.credly.com/org/cisco/badge/cisco-certified-support-technician-cybersecurity-cc.3"><img src="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" height="112" alt="Cisco CCST Cybersecurity" /></a><br/><strong>CCST</strong><br/><sub>Cybersecurity</sub></td>
+<td align="center" width="33%"><a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob" height="112" alt="Google Advanced Data Analytics" /></a><br/><strong>Advanced Data Analytics</strong><br/><sub>Professional certificate</sub></td>
+</tr>
+</table>
+
+<p align="center"><sub>Issuer artwork is displayed for recognition. DP-900 is a planned exam, not an earned credential. Links point to credential descriptions rather than individual verification records.</sub></p>
 
 ### AI Engineering & Advanced Analytics
 
