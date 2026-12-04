@@ -47,7 +47,7 @@ I think like an architect, execute like an engineer and build with a product vis
 - **AI Engineering:** applied machine learning, evaluation, intelligent APIs and human-centered AI products.
 
 <p align="center">
-  <img src="./assets/engineering-stack.svg" alt="Three connected focus areas: Cloud Architecture and DevOps forms the foundation, supporting Data Engineering, which powers AI Product Engineering." width="100%" />
+  <img src="./assets/engineering-stack.svg" alt="Three connected focus areas: Cloud Architecture and DevOps forms the foundation, supporting Data Engineering, which powers AI Engineering." width="100%" />
 </p>
 
 ## 03 / The city I am building
