@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" alt="Armando Betancourt — I am what's next. Cloud &amp; DevOps, Data and AI Engineering" width="100%" />
+  <img src="./assets/profile-hero.svg?v=20261218-3" alt="Armando Betancourt — I am what's next. Cloud &amp; DevOps, Data and AI Engineering" width="100%" />
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@ I think like an architect, execute like an engineer and build with a product vis
 ## 01 / Engineering identity
 
 <p align="center">
-  <a href="https://armandobeta.pages.dev"><img src="./assets/engineering-collector.svg" alt="I am what's next — Armando Betancourt collector card. Three engineering domains, nine core technologies, first place at the Accessible App &amp; Tech Showcase and over ten interactive learning modalities." width="100%" /></a>
+  <a href="https://armandobeta.pages.dev"><img src="./assets/engineering-collector.svg?v=20261218-3" alt="I am what's next — Armando Betancourt collector card. Three engineering domains, nine core technologies, first place at the Accessible App &amp; Tech Showcase and over ten interactive learning modalities." width="100%" /></a>
 </p>
 
 ### Engineering in numbers
@@ -130,7 +130,7 @@ Through the industry-oriented MAPS model, I combine competency-based learning, p
 A focused selection of credentials most relevant to my work across AI, data platforms and reliable product delivery.
 
 <p align="center">
-  <img src="./assets/credential-trophy-gallery.svg" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, Thinki first place, DP-900 and GH-300 (GitHub Copilot)." width="100%" />
+  <img src="./assets/credential-trophy-gallery.svg?v=20261218-3" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, Thinki first place, DP-900 and GH-300 (GitHub Copilot)." width="100%" />
 </p>
 
 <sub>Custom collector medallions use issuer marks. Credential types, the project award are labeled separately.</sub>
@@ -148,10 +148,10 @@ A focused selection of credentials most relevant to my work across AI, data plat
 <td align="center" width="33%"><a href="https://www.credly.com/org/cisco/badge/cisco-certified-support-technician-cybersecurity-cc.3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/ccst-cybersecurity-white.svg" /><source media="(prefers-color-scheme: light)" srcset="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" /><img src="./assets/badges/ccst-cybersecurity-white.svg" height="112" alt="Cisco CCST Cybersecurity" /></picture></a><br/><strong>CCST</strong><br/><sub>Cybersecurity</sub></td>
 <td align="center" width="33%"><a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob" height="112" alt="Google Advanced Data Analytics" /></a><br/><strong>Advanced Data Analytics</strong><br/><sub>Professional certificate</sub></td>
 </tr>
-<tr><td align="center" colspan="3"><a href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"><img src="https://img.shields.io/badge/GitHub_Copilot-GH--300-071B4B?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot GH-300 — custom badge" /><br/><strong>GH-300 · GitHub Copilot</strong></a><br/><sub>Certification</sub></td></tr>
+<tr><td align="center" colspan="3"><a href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"><img src="https://images.credly.com/images/6b924fae-3cd7-4233-b012-97413c62c85d/blob" height="112" alt="GitHub Copilot certification emblem" /><br/><strong>GH-300 · GitHub Copilot</strong></a><br/><sub>Certification</sub></td></tr>
 </table>
 
-<p align="center"><sub>Issuer artwork is displayed for recognition; GH-300 uses a custom display badge; CCST includes a monochrome dark-theme display adaptation. Links point to credential descriptions rather than individual verification records.</sub></p>
+<p align="center"><sub>Issuer artwork is displayed for recognition; GH-300 uses historical issuer artwork for recognition; CCST includes a monochrome dark-theme display adaptation. Links point to credential descriptions rather than individual verification records.</sub></p>
 
 ### AI Engineering & Advanced Analytics
 
