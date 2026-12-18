@@ -1,8 +1,4 @@
 <p align="center">
-  <a href="https://armandobeta.pages.dev/"><img src="https://armandobeta.pages.dev/assets/logo-armando.png" alt="Armando Betancourt — official logo" width="320" /></a>
-</p>
-
-<p align="center">
   <img src="./assets/profile-hero.svg" alt="Armando Betancourt — I am what's next. Cloud &amp; DevOps, Data and AI Engineering" width="100%" />
 </p>
 
