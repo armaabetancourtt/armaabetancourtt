@@ -148,10 +148,10 @@ A focused selection of credentials most relevant to my work across AI, data plat
 <td align="center" width="33%"><a href="https://www.credly.com/org/cisco/badge/cisco-certified-support-technician-cybersecurity-cc.3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/ccst-cybersecurity-white.svg" /><source media="(prefers-color-scheme: light)" srcset="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" /><img src="./assets/badges/ccst-cybersecurity-white.svg" height="112" alt="Cisco CCST Cybersecurity" /></picture></a><br/><strong>CCST</strong><br/><sub>Cybersecurity</sub></td>
 <td align="center" width="33%"><a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob" height="112" alt="Google Advanced Data Analytics" /></a><br/><strong>Advanced Data Analytics</strong><br/><sub>Professional certificate</sub></td>
 </tr>
-<tr><td align="center" colspan="3"><a href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"><strong>GH-300 · GitHub Copilot</strong></a><br/><sub>Certification</sub></td></tr>
+<tr><td align="center" colspan="3"><a href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"><img src="https://img.shields.io/badge/GitHub_Copilot-GH--300-071B4B?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot GH-300 — custom badge" /><br/><strong>GH-300 · GitHub Copilot</strong></a><br/><sub>Certification</sub></td></tr>
 </table>
 
-<p align="center"><sub>Issuer artwork is displayed for recognition; CCST includes a monochrome dark-theme display adaptation. Links point to credential descriptions rather than individual verification records.</sub></p>
+<p align="center"><sub>Issuer artwork is displayed for recognition; GH-300 uses a custom display badge; CCST includes a monochrome dark-theme display adaptation. Links point to credential descriptions rather than individual verification records.</sub></p>
 
 ### AI Engineering & Advanced Analytics
 
