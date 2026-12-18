@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg?v=20261218-3" alt="Armando Betancourt — I am what's next. Cloud &amp; DevOps, Data and AI Engineering" width="100%" />
+  <img src="./assets/profile-hero-editorial.svg" alt="Armando Betancourt — I am what's next. Cloud &amp; DevOps, Data and AI Engineering" width="100%" />
 </p>
 
 <p align="center">
