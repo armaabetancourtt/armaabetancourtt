@@ -130,17 +130,17 @@ Through the industry-oriented MAPS model, I combine competency-based learning, p
 A focused selection of credentials most relevant to my work across AI, data platforms and reliable product delivery.
 
 <p align="center">
-  <img src="./assets/credential-trophy-gallery.svg" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, Thinki first place, and DP-900 in the same collection. DP-900 is in preparation, planned for December 2026; not yet earned." width="100%" />
+  <img src="./assets/credential-trophy-gallery.svg" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, Thinki first place, DP-900 and GH-300 (GitHub Copilot)." width="100%" />
 </p>
 
-<sub>Custom collector medallions use issuer marks. Credential types, the project award and the in-preparation DP-900 exam are labeled separately.</sub>
+<sub>Custom collector medallions use issuer marks. Credential types, the project award are labeled separately.</sub>
 
 <p align="center"><strong>ORIGINAL BADGE ARTWORK</strong></p>
 
 <table align="center">
 <tr>
 <td align="center" width="33%"><a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-ai-fundamentals.1"><img src="https://images.credly.com/images/72a8b54d-0d27-4719-854d-5f870949ad00/blob" height="112" alt="Microsoft AI-900" /></a><br/><strong>AI-900</strong><br/><sub>Certification</sub></td>
-<td align="center" width="33%"><a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/"><img src="https://dev-to-uploads.s3.amazonaws.com/uploads/articles/xxjxdjk3gjquokl8euzu.png" height="112" alt="Azure Data Fundamentals — in preparation" /></a><br/><strong>DP-900</strong><br/><sub>In preparation · Dec 2026</sub></td>
+<td align="center" width="33%"><a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/"><img src="https://dev-to-uploads.s3.amazonaws.com/uploads/articles/xxjxdjk3gjquokl8euzu.png" height="112" alt="Microsoft Certified: Azure Data Fundamentals" /></a><br/><strong>DP-900</strong><br/><sub>Certification</sub></td>
 <td align="center" width="33%"><a href="https://www.datacamp.com/certification/data-engineer"><img src="./assets/badges/datacamp-data-engineer.svg" height="112" alt="DataCamp Certified Data Engineer" /></a><br/><strong>Data Engineer</strong><br/><sub>Certification</sub></td>
 </tr>
 <tr>
@@ -148,9 +148,10 @@ A focused selection of credentials most relevant to my work across AI, data plat
 <td align="center" width="33%"><a href="https://www.credly.com/org/cisco/badge/cisco-certified-support-technician-cybersecurity-cc.3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/ccst-cybersecurity-white.svg" /><source media="(prefers-color-scheme: light)" srcset="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" /><img src="./assets/badges/ccst-cybersecurity-white.svg" height="112" alt="Cisco CCST Cybersecurity" /></picture></a><br/><strong>CCST</strong><br/><sub>Cybersecurity</sub></td>
 <td align="center" width="33%"><a href="https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1"><img src="https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob" height="112" alt="Google Advanced Data Analytics" /></a><br/><strong>Advanced Data Analytics</strong><br/><sub>Professional certificate</sub></td>
 </tr>
+<tr><td align="center" colspan="3"><a href="https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/"><strong>GH-300 · GitHub Copilot</strong></a><br/><sub>Certification</sub></td></tr>
 </table>
 
-<p align="center"><sub>Issuer artwork is displayed for recognition; CCST includes a monochrome dark-theme display adaptation. DP-900 is a planned exam, not an earned credential. Links point to credential descriptions rather than individual verification records.</sub></p>
+<p align="center"><sub>Issuer artwork is displayed for recognition; CCST includes a monochrome dark-theme display adaptation. Links point to credential descriptions rather than individual verification records.</sub></p>
 
 ### AI Engineering & Advanced Analytics
 
@@ -161,12 +162,16 @@ A focused selection of credentials most relevant to my work across AI, data plat
 
 ### Data Engineering & Cloud Architecture
 
+- **[Microsoft Certified: Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)** · Microsoft
+
 - **Data Engineer** · DataCamp · Credential ID: `DE0019283646760`
 - **[AWS Databricks Platform Architect](https://credentials.databricks.com/78da2310-47e9-41ee-a661-51929aac0fb3)** · Databricks
 - **GCP Databricks Platform Architect** · Databricks
 - **[Advanced Techniques with Apache Spark Declarative Pipelines](https://credentials.databricks.com/f4874414-bff2-41bf-8cc9-a3058d9c85a4)** · Databricks
 
 ### DevOps & Platform Engineering
+
+- **[GitHub Copilot (GH-300)](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/)** · GitHub
 
 - **DevOps Professional Certificate by PagerDuty and LinkedIn** · PagerDuty
 - **IBM DevOps and Software Engineering Professional Certificate** · Cognitive Class (IBM)
@@ -175,10 +180,6 @@ A focused selection of credentials most relevant to my work across AI, data plat
 ### Cybersecurity
 
 - **Cisco Certified Support Technician (CCST) Cybersecurity** · Cisco
-
-### Next certification milestone
-
-- **[Exam DP-900: Microsoft Azure Data Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/)** · Microsoft · **In preparation** · Planned exam: December 2026 (not yet earned).
 
 **Languages:** English — **C1 Advanced**, EF SET English Certificate (61/100).
 
