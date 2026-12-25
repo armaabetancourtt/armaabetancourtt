@@ -129,12 +129,6 @@ Through the industry-oriented MAPS model, I combine competency-based learning, p
 
 A focused selection of credentials most relevant to my work across AI, data platforms and reliable product delivery.
 
-<p align="center">
-  <img src="./assets/credential-trophy-gallery.svg?v=20261218-3" alt="Animated trophy gallery: AI-900, DataCamp Data Engineer, DataCamp AI Engineer for Developers Associate, Cisco CCST Cybersecurity, Google Advanced Data Analytics, AWS Databricks Platform Architect accreditation, Docker Foundations, PagerDuty and LinkedIn DevOps, Thinki first place, DP-900 and GH-300 (GitHub Copilot)." width="100%" />
-</p>
-
-<sub>Custom collector medallions use issuer marks. Credential types, the project award are labeled separately.</sub>
-
 <p align="center"><strong>ORIGINAL BADGE ARTWORK</strong></p>
 
 <table align="center">
